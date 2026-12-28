@@ -10,7 +10,7 @@ motiv: haus
 
 - § 5 Arbeitsschutzgesetz nennt **psychische Belastungen bei der Arbeit** ausdrücklich.
 - Beurteilt werden die Arbeitsbedingungen, nicht die Gesundheit einzelner Personen.
-- Die Ergebnisse müssen zu Maßnahmen führen und dokumentiert werden.
+- Wo Handlungsbedarf besteht, folgen Maßnahmen. Das Ergebnis wird dokumentiert.
 
 ## Was angeschaut wird
 
@@ -26,4 +26,4 @@ Typische Felder sind Arbeitsmenge und Zeitdruck, Handlungsspielraum, Arbeitszeit
 
 ## Gut zu wissen
 
-Binden Sie den Betriebsrat, die Fachkraft für Arbeitssicherheit und den betriebsärztlichen Dienst früh ein. Sagen Sie den Beschäftigten, was mit ihren Antworten passiert. Einzelne Personen dürfen nicht erkennbar sein.
+Gibt es einen Betriebsrat, hat er bei der Gefährdungsbeurteilung ein Mitbestimmungsrecht (§ 87 Abs. 1 Nr. 7 Betriebsverfassungsgesetz). Binden Sie ihn, die Fachkraft für Arbeitssicherheit und den betriebsärztlichen Dienst früh ein. Sagen Sie den Beschäftigten, was mit ihren Antworten passiert. Einzelne Personen dürfen nicht erkennbar sein.

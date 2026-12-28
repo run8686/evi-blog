@@ -11,7 +11,7 @@ aufmacher: ja
 
 - Nachts kurz wach zu werden ist normal. Anstrengend wird es, wenn das Grübeln beginnt.
 - Bleib nicht lange wach im Bett liegen.
-- Halten die Probleme über Wochen an, sprich mit deiner Hausärztin oder deinem Hausarzt.
+- Schläfst du über Monate oft schlecht, sprich mit deiner Hausärztin oder deinem Hausarzt – bei starker Belastung schon früher.
 
 Es ist dunkel, alles ist still, und plötzlich ist jeder offene Punkt wieder da. Das kennen viele.
 
@@ -32,4 +32,6 @@ Leg dir Papier ans Bett. Schreib den Gedanken in einem Satz auf und dahinter, wa
 
 ## Wann du Hilfe holen solltest
 
-Schläfst du seit etwa drei Monaten mindestens drei Nächte pro Woche schlecht und leidest tagsüber darunter, lass das abklären. Als erste Behandlung wird eine **kognitive Verhaltenstherapie für Insomnie** empfohlen.
+Schläfst du seit etwa drei Monaten mindestens drei Nächte pro Woche schlecht und leidest tagsüber darunter, lass das abklären. Als erste Behandlung wird eine **kognitive Verhaltenstherapie für Insomnie** empfohlen. Wenn dich der schlechte Schlaf stark belastet, warte mit der Abklärung nicht so lange.
+
+Wirken die Gedanken nachts bedrohlich oder denkst du daran, dir etwas anzutun, warte nicht bis zum Morgen: Auf der Seite [Akute Hilfe](/akute-hilfe) stehen die Nummern, die sofort helfen.
