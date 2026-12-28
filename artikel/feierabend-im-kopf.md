@@ -16,7 +16,7 @@ motiv: tuer
 
 1. Schreib auf, was offen ist.
 2. Markiere, was morgen zuerst drankommt.
-3. Schließ Programme und stumm die Benachrichtigungen.
+3. Schließ Programme und schalte die Benachrichtigungen stumm.
 4. Sag dir einen festen Satz, zum Beispiel: „Für heute ist es gut.“
 
 ## Den Übergang spürbar machen

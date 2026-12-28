@@ -30,4 +30,4 @@ Schreib eine Woche lang jeden Abend drei Sätze: Was hat Kraft gekostet? Was hat
 
 ## Der nächste Schritt
 
-Such dir eine Person, der du davon erzählst. Das kann jemand aus deinem Umfeld sein, die betriebliche Sozialberatung oder deine Hausarztpraxis. Halten die Beschwerden länger als zwei Wochen an oder schränken sie dich deutlich ein, lass sie fachlich abklären.
+Such dir eine Person, der du davon erzählst. Das kann jemand aus deinem Umfeld sein, die betriebliche Sozialberatung oder deine Hausarztpraxis. Halten die Beschwerden länger als zwei Wochen an oder schränken sie dich deutlich ein, lass sie fachlich abklären. Wird es akut, warte nicht: Auf der Seite [Akute Hilfe](/akute-hilfe) stehen die Nummern, die sofort helfen.

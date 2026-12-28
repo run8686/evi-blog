@@ -17,7 +17,7 @@ Den richtigen Platz zu suchen, kostet Kraft – oft genau dann, wenn davon wenig
 
 ## Schritt 1: Die Sprechstunde
 
-In der Sprechstunde schildert ihr gemeinsam, was dich belastet. Du erfährst, ob eine Psychotherapie sinnvoll ist oder ob etwas anderes besser passt. Deine Versichertenkarte genügt.
+In der Sprechstunde schilderst du, was dich belastet. Gemeinsam klärt ihr, ob eine Psychotherapie sinnvoll ist oder ob etwas anderes besser passt. Deine Versichertenkarte genügt.
 
 Einen Termin bekommst du direkt in einer Praxis oder über die Terminservicestelle: telefonisch unter 116117 oder online auf [116117.de](https://www.116117.de).
 
